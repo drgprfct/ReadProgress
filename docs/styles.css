@@ -50,6 +50,14 @@ h1 {
   line-height: 0.98;
 }
 
+:lang(ja) h1,
+:lang(ko) h1,
+:lang(zh) h1 {
+  font-size: clamp(2.4rem, 6vw, 3.6rem);
+  line-height: 1.08;
+  word-break: keep-all;
+}
+
 h2 {
   margin: 40px 0 10px;
   font-size: 1.15rem;
@@ -72,6 +80,20 @@ li {
   flex-wrap: wrap;
   gap: 12px;
   margin-top: 32px;
+}
+
+.languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+[dir="rtl"] .links,
+[dir="rtl"] .languages {
+  direction: rtl;
 }
 
 a {
